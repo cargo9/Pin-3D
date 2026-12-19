@@ -50,3 +50,7 @@ cmake --build build
 Made with [Claude](https://claude.ai) AI by Anthropic.
 
 The UI font is [Inter](https://rsms.me/inter/) by Rasmus Andersson, licensed under the SIL Open Font License (see `assets/fonts/Inter-LICENSE.txt`).
+
+## License
+
+[MIT](LICENSE). The Inter font keeps its own license (SIL OFL).
